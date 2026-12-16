@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<title>Хайп года — Forbes</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+<style>
+  * { box-sizing: border-box; }
+  body {
+    background: #f2f2f2;
+    margin: 0;
+    padding: 40px 20px;
+    font-family: 'Inter', Arial, sans-serif;
+    color: #000;
+  }
+  .page {
+    max-width: 860px;
+    margin: 0 auto;
+    background: #fff;
+    padding: 50px 55px 40px;
+    box-shadow: 0 10px 40px rgba(0,0,0,0.12);
+  }
+  .masthead {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    border-bottom: 4px solid #000;
+    padding-bottom: 10px;
+  }
+  .masthead .brand {
+    font-family: 'Playfair Display', serif;
+    font-size: 40px;
+    font-weight: 900;
+    letter-spacing: -1px;
+    text-transform: uppercase;
+    line-height: 1;
+  }
+  .masthead .issue {
+    font-size: 12px;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    color: #666;
+  }
+  .headline {
+    font-family: 'Playfair Display', serif;
+    font-size: 64px;
+    font-weight: 900;
+    line-height: 1;
+    margin: 28px 0 6px;
+    letter-spacing: -2px;
+    text-transform: uppercase;
+  }
+  .subhead {
+    font-size: 15px;
+    color: #555;
+    font-style: italic;
+    margin-bottom: 34px;
+  }
+  table {
+    width: 100%;
+    border-collapse: collapse;
+  }
+  th {
+    text-align: left;
+    font-size: 11px;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    color: #888;
+    border-bottom: 2px solid #000;
+    padding: 0 10px 8px;
+  }
+  td {
+    padding: 18px 10px;
+    border-bottom: 1px solid #e0e0e0;
+    vertical-align: middle;
+  }
+  .rank {
+    font-family: 'Playfair Display', serif;
+    font-size: 40px;
+    font-weight: 900;
+    color: #000;
+    width: 46px;
+    text-align: center;
+    line-height: 1;
+  }
+  .photo img {
+    width: 84px;
+    height: 84px;
+    object-fit: cover;
+    filter: grayscale(100%) contrast(1.1);
+    border: 1px solid #000;
+  }
+  .name {
+    font-family: 'Playfair Display', serif;
+    font-size: 22px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: -0.5px;
+  }
+  .nomination {
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    color: #b00;
+    margin-top: 4px;
+  }
+  .desc {
+    font-size: 13px;
+    color: #555;
+    line-height: 1.45;
+    margin-top: 5px;
+  }
+  .capital {
+    font-family: 'Playfair Display', serif;
+    font-size: 20px;
+    font-weight: 700;
+    white-space: nowrap;
+    text-align: right;
+  }
+  .footer {
+    margin-top: 30px;
+    border-top: 1px solid #ccc;
+    padding-top: 12px;
+    font-size: 11px;
+    color: #999;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    display: flex;
+    justify-content: space-between;
+  }
+</style>
+</head>
+<body>
+<div class="page">
+  <div class="masthead">
+    <div class="brand">Forbes</div>
+    <div class="issue">Hype Issue · 2026</div>
+  </div>
+
+  <div class="headline">Хайп года</div>
+  <div class="subhead">Пять главных героев, которые захватили внимание</div>
+
+  <table>
+    <thead>
+      <tr>
+        <th>#</th>
+        <th>Фото</th>
+        <th>Персона</th>
+        <th style="text-align:right;">Капитализация хайпа</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td class="rank">1</td>
+        <td class="photo"><img src="1.jpg" alt="Спазмалгон"></td>
+        <td>
+          <div class="name">Спазмалгон</div>
+          <div class="nomination">Прорыв года</div>
+          <div class="desc">Взгляд, от которого отпускает любую боль. Крупный план, минимум волос, максимум харизмы.</div>
+        </td>
+        <td class="capital">₽1,2 млрд</td>
+      </tr>
+      <tr>
+        <td class="rank">2</td>
+        <td class="photo"><img src="2.jpg" alt="Геракл"></td>
+        <td>
+          <div class="name">Геракл</div>
+          <div class="nomination">Легенда в жёлтом</div>
+          <div class="desc">Размытый, но величественный. Человек-мем, который не требует доказательств.</div>
+        </td>
+        <td class="capital">₽950 млн</td>
+      </tr>
+      <tr>
+        <td class="rank">3</td>
+        <td class="photo"><img src="3.jpg" alt="Пёс"></td>
+        <td>
+          <div class="name">Пёс</div>
+          <div class="nomination">Ночной дозор</div>
+          <div class="desc">Вспышка, полосатая Puma и взгляд человека, который точно что-то видел.</div>
+        </td>
+        <td class="capital">₽780 млн</td>
+      </tr>
+      <tr>
+        <td class="rank">4</td>
+        <td class="photo"><img src="4.jpg" alt="Данил Z."></td>
+        <td>
+          <div class="name">Данил Z.</div>
+          <div class="nomination">Икона стиля</div>
+          <div class="desc">Сигарета, серый шарф, растрёпанные волосы. Постирония во плоти.</div>
+        </td>
+        <td class="capital">₽610 млн</td>
+      </tr>
+      <tr>
+        <td class="rank">5</td>
+        <td class="photo"><img src="5.jpg" alt="Малыш Джо"></td>
+        <td>
+          <div class="name">Малыш Джо</div>
+          <div class="nomination">Улыбка года</div>
+          <div class="desc">Искренность, которой не хватает этому миру. Добрый вайб и закрытые глаза.</div>
+        </td>
+        <td class="capital">₽490 млн</td>
+      </tr>
+    </tbody>
+  </table>
+
+  <div class="footer">
+    <span>Forbes Hype Ranking</span>
+    <span>Спецвыпуск · 5 номинаций</span>
+  </div>
+</div>
+</body>
+</html>
